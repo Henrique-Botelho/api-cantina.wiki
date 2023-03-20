@@ -1,3 +1,5 @@
 * [HOME](https://github.com/Henrique-Botelho/api-cantina/wiki)
   * [Resumo](https://github.com/Henrique-Botelho/api-cantina/wiki#resumo)
+  * [Como usar essa documentação?](https://github.com/Henrique-Botelho/api-cantina/wiki#como-usar-essa-documenta%C3%A7%C3%A3o)
+  * [Agradecimentos](https://github.com/Henrique-Botelho/api-cantina/wiki#agradecimentos)
 * [Dependências](https://github.com/Henrique-Botelho/api-cantina/wiki/Depend%C3%AAncias)
